@@ -1,0 +1,7 @@
+Naive RAG is the simplest implementation of Retrieval-Augemented Generation(RAG),
+where a system retrieves relevent information from an external knowledge source and 
+provides that information to a Large Language Model (LLM) to generate an answer.
+
+In simple words, Naive RAG allows an LLM to answer questions using our own document instead of relying only on the knowledge it learned during the training.
+
+W
