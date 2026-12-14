@@ -1,0 +1,60 @@
+Advanced RAG is an improved RAG architecture that introducs addtional techniques before
+and after document retrieval to improve retrieval accuract, relevance, context quality, and answer generation.
+
+In Naive RAG, we generally follow:
+1. Load documents.
+2. Split documents into chunks.
+3. Generate embeddings.
+4. Store embeddings in a vector database.
+5. Retrieve relevant chunks.
+6. Pass retrieved chunks to the LLM.
+7. Generate an answer.
+However, Naive RAG has some limitations:
+- It may retrieve irrelevant document chunks.
+- It may miss important information.
+- The user's query may not match the document's wording.
+- Retrieved context may contain unnecessary information.
+- The LLM may generate an answer using insufficient context.
+Advanced RAG addresses these problems by improving the retrieval and generation pipeline.
+
+Naive RAG VS Advanced RAG
+
+Naive RAG	                    Advanced RAG
+Basic vector retrieval  	Improved retrieval strategies
+Direct query retrieval	    Query transformation
+Basic similarity search 	Hybrid search and reranking
+Direct context passing	    Context filtering and compression
+Simple generation	        Improved context-grounded generation
+
+
+Advanced RAG architecture
+User Query
+    
+Query Transformation
+
+Rewrite, expand or decompose query
+
+Hybrid Retrieval
+
+Vector Search + Keyword Search
+
+Reranking
+
+Rank documents by relevance
+
+Contextual Compression
+
+Remove irrelevant information
+
+LLM Generation
+
+Final Answer
+
+Important techniques in Advanced RAG
+1. Query Transformation
+=> Query transformation modifies the original user question into a better search 
+query so that the retriever can find more relevant documents.
+
+2. Hybrid Search
+=> Hybrid Search combines semantic vector search and tradional Keyword-based
+search to retrieve relevant documents.
